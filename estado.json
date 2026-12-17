@@ -1,0 +1,20 @@
+{
+  "serie_actual": "La Pera Traicionada",
+  "total_capitulos": 7,
+  "siguiente": {"numero": 2, "nombre": "La carta"},
+  "capitulos": [
+    {
+      "serie": "La Pera Traicionada",
+      "numero": 1,
+      "nombre": "La boda",
+      "fecha": "2026-12-17",
+      "resumen": "Sandra detiene la boda; Perla pierde la hacienda y recibe una carta de su papá.",
+      "video": null,
+      "portada": null,
+      "descripcion_tiktok": null,
+      "youtube_url": "https://youtube.com/shorts/a_xpKbyKggE",
+      "tiktok": "publicado",
+      "tiktok_url": "https://www.tiktok.com/@frutinovelassimplesorg/video/7720272458732834049"
+    }
+  ]
+}
