@@ -1,7 +1,10 @@
 {
   "serie_actual": "La Pera Traicionada",
   "total_capitulos": 7,
-  "siguiente": {"numero": 2, "nombre": "La carta"},
+  "siguiente": {
+    "numero": 3,
+    "nombre": "La otra esposa"
+  },
   "capitulos": [
     {
       "serie": "La Pera Traicionada",
@@ -15,6 +18,20 @@
       "youtube_url": "https://youtube.com/shorts/a_xpKbyKggE",
       "tiktok": "publicado",
       "tiktok_url": "https://www.tiktok.com/@frutinovelassimplesorg/video/7720272458732834049"
+    },
+    {
+      "serie": "La Pera Traicionada",
+      "numero": 2,
+      "nombre": "La carta",
+      "fecha": "2026-12-19",
+      "resumen": "La silueta huye y deja su sombrero; la carta esconde un mapa al muelle viejo, donde Perla halla el bote de su papá con un hueco hecho a propósito. Lisandro los espía y alguien los encierra.",
+      "video": "videos/la-pera-traicionada-cap02.mp4",
+      "portada": "videos/la-pera-traicionada-cap02-portada.jpg",
+      "descripcion_tiktok": "La carta de su papá escondía un mapa... y en el muelle viejo descubrió la verdad 😱🍐 Capítulo 2: La carta. ¿Quién los encerró? Comenta MUELLE para el Capítulo 3 #frutinovela #frutinovelas #telenovela #drama #parati",
+      "youtube_url": "https://youtube.com/shorts/mHlNzr4-qeI",
+      "tiktok": "pendiente",
+      "tiktok_url": null
     }
-  ]
+  ],
+  "videos_largos": []
 }
