@@ -1,0 +1,38 @@
+# La Pera Traicionada - Capítulo 4: La inversionista
+SERIE='LA PERA TRAICIONADA'; CAP=4
+NOLABEL=('title','end','arrive')
+# (id, escena, quien, texto, pausa_despues)
+L=[
+("h1","arrive","LISANDRO","¿Y usted quién es, señora?",.2),
+("h2","arrive","PERLA","Esmeralda de Oro. Y vengo a comprar su hacienda.",.3),
+("h3","arrive","NARRADOR","Nadie sabía que debajo de ese sombrero... estaba Perla.",.5),
+("t1","title","NARRADOR","La Pera Traicionada. Capítulo cuatro: La inversionista.",.5),
+("b1","plan","NARRADOR","Un día antes, en la casita de Kike, Sandra tenía un plan.",.2),
+("b2","plan","SANDRA","El contrato original está en la caja fuerte de la hacienda.",.2),
+("b3","plan","SANDRA","Si lo sacamos, Lisandro no podrá probar nada.",.3),
+("b4","plan","PERLA","Pero él me conoce. Me va a reconocer.",.3),
+("d1","dress","SANDRA","No si te conviertes en la mujer más rica del valle.",.3),
+("d2","dress","NARRADOR","Un sombrero enorme, gafas oscuras y un collar de perlas.",.3),
+("d3","dress2","SANDRA","La clave de la caja es siete, siete, siete. Nunca la cambia.",.2),
+("d4","dress2","SANDRA","Y nunca te quites el sombrero. Si ve tu flor, estás perdida.",.5),
+("g1","garden","NARRADOR","Al día siguiente, Perla volvió a la casa donde creció.",.2),
+("g2","garden","PERLA","Mi jardín... ahora todo es de él.",.3),
+("g3","garden","NARRADOR","Un jardinero callado, con sombrero de paja, no le quitaba los ojos de encima.",.5),
+("s1","salon","LISANDRO","Bienvenida, señora de Oro. ¿Cuánto ofrece por La Dulzura?",.2),
+("s2","salon","PERLA","Cien mil monedas. Pero primero quiero ver los papeles.",.3),
+("s3","salon","LISANDRO","Por cien mil, le traigo el mejor jugo de la casa. Un momento.",.4),
+("k1","safe","NARRADOR","Perla tenía un minuto. Ni un segundo más.",.2),
+("k2","safe","PERLA","Siete... siete... siete.",.4),
+("k3","safe2","PERLA","¡El contrato! Y aquí hay algo más...",.3),
+("k4","forgery","NARRADOR","Una hoja llena de firmas. Todas decían lo mismo: Don Peral.",.2),
+("k5","forgery","PERLA","¡Está practicando la firma de papá! ¡La va a falsificar!",.3),
+("k6","window","KIKE","¡Señorita, rápido! ¡Ya viene!",.4),
+("j1","toast","LISANDRO","Su jugo, señora. Brindemos por nuestro negocio.",.2),
+("j2","toast","LISANDRO","Qué raro... usted me recuerda a alguien.",.3),
+("j3","toast","PERLA","Las mujeres ricas nos parecemos todas, señor Limón.",.4),
+("w1","wind","NARRADOR","Pero una ráfaga de viento entró por la ventana.",.5),
+("w2","reveal","LISANDRO","Esa flor rosada... yo la he visto antes.",.3),
+("w3","reveal2","LISANDRO","Bienvenida a casa... Perla.",.4),
+("w4","doors","LISANDRO","¡Guardias! ¡Cierren todas las puertas!",.6),
+("e1","end","NARRADOR","¿Podrá escapar con el contrato? Comenta DISFRAZ para el capítulo cinco.",3.0),
+]

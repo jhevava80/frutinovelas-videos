@@ -164,6 +164,7 @@ def char(c,k,x,y,s=1,emo='neutral',mouth=0,t=0,look=(0,0),hands=None,flip=1,walk
     elif k=='peral': legs(c,D,walk,t,'#5A3A1C','#6B5A3A')
     elif k=='kike': legs(c,D,walk,t,'#7A3A1C','#2F5C8F')
     elif k=='sandia': legs(c,D,walk,t,'#D3122E')
+    elif k=='perla' and 'gala' in variant: legs(c,D,walk,t,'#FFD23C')
     elif k=='perla' and 'vestido' not in variant: legs(c,D,walk,t,'#E77FA0')
     c.drawPath(body,P(None,sh=rad(-50,-420,330,D['g'],[0,.5,1])))
     c.save(); c.clipPath(body,True)
@@ -220,6 +221,12 @@ def char(c,k,x,y,s=1,emo='neutral',mouth=0,t=0,look=(0,0),hands=None,flip=1,walk
             xx=-150+i*37.5; yy=-205+26*(1-(xx/158)**2); ell(c,xx,yy,9,9,P('#FFFFFF')); c.drawCircle(xx,yy,9,P(C('#A99BC8'),sw=3))
         if dirty:
             for a,b,r in((-120,-30,26),(40,-24,34),(150,-40,20),(-30,-60,14)): ell(c,a,b,r,r*.5,P(C('#6B4A2C',150)))
+    elif k=='perla' and 'gala' in variant:
+        # disfraz de inversionista (Cap. 4): vestido morado con brillos dorados
+        c.save(); c.clipPath(body,True); c.drawRect(R(-200,-215,400,205),P(None,sh=lin(0,-215,0,-10,['#8E44C0','#4A1A72'])))
+        for i in range(8):
+            for j in range(3): ell(c,-160+i*46+(23 if j%2 else 0),-185+j*36,4,4,P('#FFD23C'))
+        c.restore(); c.drawLine(-166,-213,166,-213,P('#FFD23C',sw=10)); c.drawPath(body,P(OUT,sw=8))
     elif k=='perla':
         c.save(); c.clipPath(body,True); c.drawRect(R(-200,-210,400,200),P('#F28BB0'))
         for i in range(8):
