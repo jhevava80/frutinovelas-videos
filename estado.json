@@ -2,8 +2,8 @@
   "serie_actual": "La Pera Traicionada",
   "total_capitulos": 7,
   "siguiente": {
-    "numero": 4,
-    "nombre": "La inversionista"
+    "numero": 5,
+    "nombre": "El secreto de Kike"
   },
   "capitulos": [
     {
@@ -42,6 +42,19 @@
       "portada": "videos/la-pera-traicionada-cap03-portada.jpg",
       "descripcion_tiktok": "La mujer que arruinó su boda... ahora es su única aliada 😱🍐 Capítulo 3: La otra esposa. ¿Quién encontrará primero a don Peral? Comenta FIRMA para el Capítulo 4 #frutinovela #frutinovelas #telenovela #drama #parati",
       "youtube_url": "https://youtube.com/shorts/HnOcKPV29VY",
+      "tiktok": "pendiente",
+      "tiktok_url": null
+    },
+    {
+      "serie": "La Pera Traicionada",
+      "numero": 4,
+      "nombre": "La inversionista",
+      "fecha": "2026-12-21",
+      "resumen": "Perla entra a la hacienda disfrazada de la millonaria Esmeralda de Oro; un jardinero callado con sombrero de paja la observa. Abre la caja fuerte (clave 777), saca el contrato original y descubre que Lisandro practica la firma de don Peral para falsificarla. Una ráfaga le tumba el sombrero y Lisandro reconoce su flor rosada: cierra las puertas.",
+      "video": "videos/la-pera-traicionada-cap04.mp4",
+      "portada": "videos/la-pera-traicionada-cap04-portada.jpg",
+      "descripcion_tiktok": "Entró disfrazada de millonaria a la casa del villano... y una flor la delató 😱🍐 Capítulo 4: La inversionista. ¿Podrá escapar con el contrato? Comenta DISFRAZ para el Capítulo 5 #frutinovela #frutinovelas #telenovela #drama #parati",
+      "youtube_url": "https://youtube.com/shorts/gZbuvmLLPMs",
       "tiktok": "pendiente",
       "tiktok_url": null
     }
