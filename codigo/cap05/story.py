@@ -1,0 +1,37 @@
+# La Pera Traicionada - Capítulo 5: El secreto de Kike
+SERIE='LA PERA TRAICIONADA'; CAP=5
+NOLABEL=('title','end','trap')
+# (id, escena, quien, texto, pausa_despues)
+L=[
+("h1","trap","LISANDRO","Dame ese contrato, Perla. No tienes salida.",.2),
+("h2","trap","PERLA","¡Nunca! Este contrato es de mi papá.",.3),
+("h3","tease","NARRADOR","Pero esa noche, Perla iba a descubrir un secreto aún peor.",.5),
+("t1","title","NARRADOR","La Pera Traicionada. Capítulo cinco: El secreto de Kike.",.5),
+("a1","dark","NARRADOR","De pronto, todas las velas del salón se apagaron.",.3),
+("a2","dark2","SANDRA","¡Perla, por aquí! ¡Salta por la ventana!",.2),
+("a3","dark3","LISANDRO","¡Atrápenlas! ¡Que no se escapen!",.4),
+("r1","run","NARRADOR","Corrieron por el jardín, en plena noche.",.2),
+("r2","run","KIKE","¡Al auto, rápido! ¡Yo manejo!",.4),
+("r3","spill","NARRADOR","Ya a salvo en la casita de Kike, su bolso se cayó... y se regaron decenas de cartas.",.4),
+("l1","letters","PERLA","Esta letra... ¡es la letra de mi papá!",.3),
+("l2","letters","NARRADOR","Todas decían lo mismo. Para Kike, el cartero. De: Don Peral.",.5),
+("c1","confront","PERLA","Kike... ¿desde cuándo recibes cartas de mi papá?",.3),
+("c2","confront","KIKE","Desde hace cinco años, señorita.",.4),
+("c3","confront","PERLA","¡Cinco años! ¡Y yo llorándolo todas las noches!",.3),
+("c4","confront","SANDRA","Kike, ¿tú sabías que don Peral estaba vivo?",.2),
+("c5","confront","KIKE","Él me hizo jurar que no le diría nada a nadie.",.4),
+("b1","betray","PERLA","Confiaba en ti. Eras mi único amigo.",.3),
+("b2","betray","PERLA","Y tú también me mentiste. Igual que Lisandro.",.4),
+("b3","moon","NARRADOR","Perla le dio la espalda... y salió sola bajo la luna.",.4),
+("k1","moon2","KIKE","¡Espere! Lea la última carta, por favor.",.4),
+("k2","letter2","DON PERAL","Kike, cuida a mi hija. Si Lisandro sabe que estoy vivo, irá por ella.",.4),
+("k3","moon3","KIKE","Callé para protegerla, señorita. Nunca para lastimarla.",.3),
+("p1","moon3","PERLA","Perdóname, Kike. ¿Dónde está mi papá?",.3),
+("p2","moon3","KIKE","Las cartas nunca traen dirección. Solo huelen a las rosas de su jardín.",.5),
+("x1","bushes","NARRADOR","Pero alguien había escuchado todo.",.3),
+("x2","capture","LISANDRO","Gracias por la pista, cartero.",.2),
+("x3","capture","KIKE","¡Señorita, corra! ¡Salve el contrato!",.2),
+("x4","scream","PERLA","¡Kike! ¡Nooo!",.4),
+("x5","threat","LISANDRO","Si quieres volver a ver a tu amigo... tráeme el contrato.",.6),
+("e1","end","NARRADOR","¿Salvará a Kike o al contrato? Comenta CARTERO para el capítulo seis.",3.0),
+]
