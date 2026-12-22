@@ -2,8 +2,8 @@
   "serie_actual": "La Pera Traicionada",
   "total_capitulos": 7,
   "siguiente": {
-    "numero": 5,
-    "nombre": "El secreto de Kike"
+    "numero": 6,
+    "nombre": "El regreso"
   },
   "capitulos": [
     {
@@ -55,6 +55,19 @@
       "portada": "videos/la-pera-traicionada-cap04-portada.jpg",
       "descripcion_tiktok": "Entró disfrazada de millonaria a la casa del villano... y una flor la delató 😱🍐 Capítulo 4: La inversionista. ¿Podrá escapar con el contrato? Comenta DISFRAZ para el Capítulo 5 #frutinovela #frutinovelas #telenovela #drama #parati",
       "youtube_url": "https://youtube.com/shorts/gZbuvmLLPMs",
+      "tiktok": "pendiente",
+      "tiktok_url": null
+    },
+    {
+      "serie": "La Pera Traicionada",
+      "numero": 5,
+      "nombre": "El secreto de Kike",
+      "fecha": "2026-12-22",
+      "resumen": "Sandra apaga las velas y saca a Perla por la ventana con el contrato. En la casita de Kike se riegan decenas de cartas de don Peral: Kike las recibía desde hace cinco años y lo calló porque don Peral se lo pidió para protegerla. Perla se siente traicionada, lee la última carta y lo perdona; las cartas huelen a las rosas de su jardín. Lisandro los escuchaba: atrapa a Kike y exige el contrato a cambio.",
+      "video": "videos/la-pera-traicionada-cap05.mp4",
+      "portada": "videos/la-pera-traicionada-cap05-portada.jpg",
+      "descripcion_tiktok": "Su mejor amigo recibía cartas de su papá... y nunca se lo dijo 😱🍐 Capítulo 5: El secreto de Kike. ¿Salvará a Kike o al contrato? Comenta CARTERO para el Capítulo 6 #frutinovela #frutinovelas #telenovela #drama #parati",
+      "youtube_url": "https://youtube.com/shorts/YBWi7_-c3QE",
       "tiktok": "pendiente",
       "tiktok_url": null
     }
