@@ -1,0 +1,38 @@
+# La Pera Traicionada - Capítulo 6: El regreso
+SERIE='LA PERA TRAICIONADA'; CAP=6
+NOLABEL=('title','end')
+# (id, escena, quien, texto, pausa_despues)
+L=[
+("h1","threat","LISANDRO","A medianoche, en mi hacienda. El contrato... o tu amigo.",.3),
+("h2","tease","NARRADOR","Esa noche volvería alguien que todos creían muerto.",.5),
+("t1","title","NARRADOR","La Pera Traicionada. Capítulo seis: El regreso.",.5),
+("a1","alone","NARRADOR","Perla se quedó sola, con el contrato en las manos.",.3),
+("a2","alone","PERLA","Si lo entrego, pierdo la hacienda. Si no... pierdo a Kike.",.4),
+("s1","talk","SANDRA","No estás sola, Perla. Yo voy contigo.",.3),
+("s2","talk","PERLA","Kike dijo que las cartas olían a rosas... como el jardín de la hacienda.",.3),
+("s3","mem","SANDRA","¿El jardinero callado? ¿El del sombrero de paja?",.3),
+("s4","mem","PERLA","Siempre estuvo ahí... mirándome.",.5),
+("g1","enter","NARRADOR","A medianoche, Perla entró al jardín de la hacienda.",.3),
+("g2","exch","KIKE","¡Señorita, no lo haga! ¡No le dé el contrato!",.3),
+("g3","exch","LISANDRO","Qué tierno. Ahora, el contrato.",.3),
+("g4","exch","PERLA","Primero suelta a Kike.",.3),
+("g5","exch","LISANDRO","Aquí las reglas las pongo yo.",.2),
+("g6","snatch","NARRADOR","Y le arrancó el contrato de las manos.",.3),
+("g7","laugh","LISANDRO","¡Por fin! Con la firma falsa de don Peral, todo será mío.",.4),
+("v1","voice","DON PERAL","Esa firma nunca será tuya, Lisandro.",.4),
+("v2","reveal","NARRADOR","Entre los rosales salió el jardinero callado... y la luna le iluminó la cara.",.4),
+("v3","closeP","PERLA","¿Papá?",.4),
+("v4","closeD","DON PERAL","Hija mía. Perdóname por esconderme tanto tiempo.",.3),
+("v5","closeL","LISANDRO","¡Imposible! ¡Yo te vi hundirte en el mar!",.3),
+("f1","sea","DON PERAL","Un pescador me sacó del agua.",.2),
+("f2","mem2","DON PERAL","Y volví como jardinero, para cuidar a mi hija sin que tú lo supieras.",.4),
+("u1","hug","PERLA","Cinco años, papá... cinco años.",.3),
+("u2","hug","DON PERAL","Ya no me voy a ir nunca más.",.4),
+("k1","free","KIKE","¡Don Peral! ¡Sabía que usted vendría!",.3),
+("k2","stand","DON PERAL","Ese contrato no vale nada sin mi firma. Y jamás voy a firmar.",.4),
+("x1","closeL2","LISANDRO","¿Ah, sí? Entonces, si no es mía... no será de nadie.",.3),
+("x2","torch","NARRADOR","Lisandro le quitó la antorcha a un guardia y corrió hacia la casa.",.3),
+("x3","fire","LISANDRO","¡Voy a quemar La Dulzura hasta la última tabla!",.3),
+("x4","scream","PERLA","¡Nooo! ¡La casa de mi papá!",.5),
+("e1","end","NARRADOR","¿Podrán salvar la hacienda? Comenta FUEGO para el capítulo siete.",3.0),
+]

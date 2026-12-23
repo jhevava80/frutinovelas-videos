@@ -1,0 +1,15 @@
+# Portada Cap. 6 (1080x1920, todo el texto entre y=260 y y=1660)
+from scenes import *
+sf_=skia.Surface(W,H);c=sf_.getCanvas();t=2.0
+c.save();cam(c,540,1000,1.0);garden_bg(c,0);c.restore()
+c.drawRect(R(0,0,W,H),P(C('#140818',110)))
+c.drawRect(R(0,0,W,H),P(None,sh=rad(540,1250,800,[C('#FF7A1A',60),C('#FF7A1A',0)])))
+char(c,'limon',860,1390,.95,'evil',0,t,(-.8,0),hands=((-230,-150),(120,-500)))
+torch(c,860+120*.95,1390-500*.95+125,t,.85)
+char(c,'perla',200,1400,.95,'cry',0,t,(.8,0),variant=GALA)
+ell(c,540,1100,330,330,P(C('#FFF2A0',70),blur=50))
+char(c,'peral',540,1440,1.15,'angry',0,t,(0,.1))
+vig(c,160,'#05020A')
+bigtitle(c,425,k=.86);fo(c,skia.Path().addRoundRect(R(130,608,820,90),45,45),'#D3122E',8,C('#FFE9A8'));text(c,'CAPÍTULO 6: EL REGRESO',540,674,'title',60,maxw=770)
+text(c,'¡EL JARDINERO',540,1518,'title',104,'#FFFFFF','#1A0614',32,maxw=980);text(c,'ERA SU PAPÁ!',540,1630,'title',116,'#FFD23C','#1A0614',34,maxw=980)
+sf_.makeImageSnapshot().save('portada.png',skia.kPNG)
