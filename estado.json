@@ -2,8 +2,8 @@
   "serie_actual": "La Pera Traicionada",
   "total_capitulos": 7,
   "siguiente": {
-    "numero": 6,
-    "nombre": "El regreso"
+    "numero": 7,
+    "nombre": "El gran final"
   },
   "capitulos": [
     {
@@ -68,6 +68,19 @@
       "portada": "videos/la-pera-traicionada-cap05-portada.jpg",
       "descripcion_tiktok": "Su mejor amigo recibía cartas de su papá... y nunca se lo dijo 😱🍐 Capítulo 5: El secreto de Kike. ¿Salvará a Kike o al contrato? Comenta CARTERO para el Capítulo 6 #frutinovela #frutinovelas #telenovela #drama #parati",
       "youtube_url": "https://youtube.com/shorts/YBWi7_-c3QE",
+      "tiktok": "pendiente",
+      "tiktok_url": null
+    },
+    {
+      "serie": "La Pera Traicionada",
+      "numero": 6,
+      "nombre": "El regreso",
+      "fecha": "2026-12-23",
+      "resumen": "Lisandro tiene a Kike y exige el contrato a medianoche. Perla y Sandra sospechan del jardinero callado de las rosas. En el jardín de la hacienda Lisandro le arranca el contrato a Perla, pero del rosal sale don Peral: era el jardinero; un pescador lo salvó del mar. Padre e hija se abrazan, liberan a Kike y don Peral dice que jamás firmará. Lisandro toma una antorcha y corre a quemar la hacienda.",
+      "video": "videos/la-pera-traicionada-cap06.mp4",
+      "portada": "videos/la-pera-traicionada-cap06-portada.jpg",
+      "descripcion_tiktok": "Todos lo creían muerto... y era el jardinero de la hacienda 😱🍐 Capítulo 6: El regreso. ¿Podrán salvar la hacienda? Comenta FUEGO para el Capítulo 7 #frutinovela #frutinovelas #telenovela #drama #parati",
+      "youtube_url": "https://youtube.com/shorts/2oB9PAmP_Lg",
       "tiktok": "pendiente",
       "tiktok_url": null
     }
