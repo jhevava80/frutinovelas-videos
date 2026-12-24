@@ -1,0 +1,37 @@
+# La Pera Traicionada - Capítulo 7: El gran final
+SERIE='LA PERA TRAICIONADA'; CAP=7
+NOLABEL=('title','end')
+# (id, escena, quien, texto, pausa_despues)
+L=[
+("h1","hook","LISANDRO","¡Adiós, Hacienda La Dulzura! ¡Hasta la última tabla!",.3),
+("h2","tease","NARRADOR","Esta noche se acaban los secretos... para siempre.",.5),
+("t1","title","NARRADOR","La Pera Traicionada. Capítulo siete: El gran final.",.5),
+("r1","chase","PERLA","¡Detente, Lisandro! ¡Esa es la casa de mi papá!",.3),
+("r2","well","KIKE","¡Señorita Sandra, el pozo! ¡Rápido, agua!",.3),
+("r3","door","LISANDRO","¡Nadie me va a detener! ¡Guardias, atrápenlos!",.4),
+("g1","guards","NARRADOR","Pero los guardias coco se miraron... y no se movieron.",.3),
+("g2","guards","DON PERAL","Muchachos, esta hacienda les dio trabajo a sus familias. ¿De qué lado están?",.4),
+("g3","grab","NARRADOR","Y los guardias agarraron a Lisandro de los brazos.",.3),
+("w1","splash","SANDRA","¡Esto es por mi finca El Sandial!",.2),
+("w2","splash","NARRADOR","¡Splash! La antorcha se apagó.",.3),
+("w3","wet","LISANDRO","¡Mi traje! ¡Mi peinado!",.3),
+("w4","wet2","LISANDRO","Ríanse... El contrato con la firma de don Peral ya lo tiene el juez.",.5),
+("c1","court","NARRADOR","Al día siguiente, todo el pueblo llenó la plaza para el juicio.",.3),
+("c2","judge","JUEZ","Este contrato dice que don Peral vendió su hacienda. ¿Es su firma?",.3),
+("c3","courtL","LISANDRO","¡Claro que sí, señor juez! Él mismo la firmó.",.3),
+("c4","courtD","DON PERAL","Imposible, señor juez. Ese día yo estaba en el fondo del mar.",.4),
+("c5","sheet","PERLA","Y aquí está la hoja donde Lisandro practicaba la firma de mi papá.",.3),
+("c6","courtS","SANDRA","Y a mí me robó mi finca con el mismo truco.",.4),
+("c7","verdict","JUEZ","¡El contrato queda anulado! La Dulzura es de don Peral, y El Sandial vuelve a Sandra.",.4),
+("c8","courtL2","LISANDRO","¡Nooo! ¡Esto no se queda así!",.3),
+("c9","verdict2","JUEZ","Así se queda. Su castigo: exprimir limonada para todo el pueblo... por un año.",.5),
+("l1","lemon","LISANDRO","¿Quién quiere limonada?... Bien dulcecita.",.5),
+("p1","party","NARRADOR","Esa tarde, la hacienda se llenó de música otra vez.",.3),
+("p2","sandra","SANDRA","Gracias, Perla. Recuperé mi finca... y gané una amiga.",.3),
+("k1","kike","KIKE","Señorita Perla... cinco años entregándole cartas. Hoy le traigo la mía.",.4),
+("k2","letter","PERLA","«Te quiero, Perla. Firma: Kike.»",.4),
+("k3","kiss","PERLA","Yo también te quiero, cartero.",.3),
+("k4","papa","DON PERAL","¡Por fin! ¡Ya era hora, muchacho!",.4),
+("f1","final","NARRADOR","Y en La Dulzura, por fin, todo volvió a ser dulce.",.5),
+("e1","end","NARRADOR","Fin. ¿Qué fruta quieres de protagonista en la próxima historia? ¡Comenta tu fruta!",3.0),
+]

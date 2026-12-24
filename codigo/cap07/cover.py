@@ -1,0 +1,15 @@
+# Portada Cap. 7 (1080x1920, todo el texto entre y=260 y y=1660)
+from scenes import *
+sf_=skia.Surface(W,H);c=sf_.getCanvas();t=2.0
+c.drawRect(R(0,0,W,H),P('#000000'))
+c.save();cam(c,540,920,1.0);hac_bg(c,0);c.restore()
+c.drawRect(R(0,0,W,H),P(C('#2A0614',90)))
+garland(c,t)
+char(c,'kike',830,1400,.9,'love',0,t,(-.8,0))
+char(c,'perla',250,1410,.95,'love',0,t,(.8,0))
+char(c,'peral',540,1440,1.05,'laugh',0,t,(0,.1),hands=((-240,-540),(240,-540)))
+heart(c,330,800,.9); heart(c,760,820,.8)
+petals(c,t,18); vig(c,150,'#2A0614')
+bigtitle(c,425,k=.86);fo(c,skia.Path().addRoundRect(R(110,608,860,90),45,45),'#D3122E',8,C('#FFE9A8'));text(c,'CAPÍTULO 7: EL GRAN FINAL',540,674,'title',60,maxw=800)
+text(c,'¡LA VERDAD',540,1518,'title',110,'#FFFFFF','#1A0614',32,maxw=980);text(c,'SALE A LA LUZ!',540,1630,'title',110,'#FFD23C','#1A0614',34,maxw=980)
+sf_.makeImageSnapshot().save('portada.png',skia.kPNG)
