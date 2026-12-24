@@ -98,5 +98,14 @@
       "tiktok_url": null
     }
   ],
-  "videos_largos": []
+  "videos_largos": [
+    {
+      "serie": "La Pera Traicionada",
+      "fecha": "2026-12-24",
+      "video": "videos/la-pera-traicionada-historia-completa.mp4",
+      "portada": "videos/la-pera-traicionada-historia-completa-portada.jpg",
+      "youtube_url": null,
+      "youtube": "pendiente (límite de Windsor: 1 subida a YouTube al día)"
+    }
+  ]
 }
