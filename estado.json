@@ -2,8 +2,8 @@
   "serie_actual": "La Pera Traicionada",
   "total_capitulos": 7,
   "siguiente": {
-    "numero": 7,
-    "nombre": "El gran final"
+    "numero": 1,
+    "nombre": "Serie nueva (por definir)"
   },
   "capitulos": [
     {
@@ -81,6 +81,19 @@
       "portada": "videos/la-pera-traicionada-cap06-portada.jpg",
       "descripcion_tiktok": "Todos lo creían muerto... y era el jardinero de la hacienda 😱🍐 Capítulo 6: El regreso. ¿Podrán salvar la hacienda? Comenta FUEGO para el Capítulo 7 #frutinovela #frutinovelas #telenovela #drama #parati",
       "youtube_url": "https://youtube.com/shorts/2oB9PAmP_Lg",
+      "tiktok": "pendiente",
+      "tiktok_url": null
+    },
+    {
+      "serie": "La Pera Traicionada",
+      "numero": 7,
+      "nombre": "El gran final",
+      "fecha": "2026-12-24",
+      "resumen": "Lisandro corre con la antorcha a quemar la hacienda; los guardias coco se ponen del lado de don Peral y Sandra apaga la antorcha de un baldazo. Lisandro dice que el juez ya tiene el contrato con la firma falsa, pero en el juicio de la plaza Perla muestra la hoja donde practicaba la firma: el juez aguacate anula el contrato, devuelve La Dulzura a don Peral y El Sandial a Sandra, y castiga a Lisandro a exprimir limonada para el pueblo un año. Kike le entrega a Perla su propia carta de amor y ella lo quiere también. FIN.",
+      "video": "videos/la-pera-traicionada-cap07.mp4",
+      "portada": "videos/la-pera-traicionada-cap07-portada.jpg",
+      "descripcion_tiktok": "Quiso quemar la hacienda... pero esta vez nadie lo dejó solo 😱🍐 Capítulo 7: El gran final. ¿Qué fruta quieres de protagonista en la próxima historia? Comenta tu fruta #frutinovela #frutinovelas #telenovela #drama #parati",
+      "youtube_url": "https://youtube.com/shorts/mecQ4fMqlEw",
       "tiktok": "pendiente",
       "tiktok_url": null
     }
