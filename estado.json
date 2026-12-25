@@ -1,9 +1,9 @@
 {
-  "serie_actual": "La Pera Traicionada",
+  "serie_actual": "La Voz Robada",
   "total_capitulos": 7,
   "siguiente": {
-    "numero": 1,
-    "nombre": "Serie nueva (por definir)"
+    "numero": 2,
+    "nombre": "El cuaderno"
   },
   "capitulos": [
     {
@@ -96,6 +96,19 @@
       "youtube_url": "https://youtube.com/shorts/mecQ4fMqlEw",
       "tiktok": "pendiente",
       "tiktok_url": null
+    },
+    {
+      "serie": "La Voz Robada",
+      "numero": 1,
+      "nombre": "La canción",
+      "fecha": "2026-12-25",
+      "resumen": "Mora, una mora que canta por monedas en el mercado de Villa Jugosa, conoce a Tomás, técnico de sonido. Don Maracuyá, mánager de la estrella Gianna Granada, se lleva su cuaderno de canciones; esa noche Gianna estrena 'Corazón de mora' en la televisión como suya. En Estudios Granada echan a Mora, y Tomás le revela que Gianna no sabe cantar.",
+      "video": "videos/la-voz-robada-cap01.mp4",
+      "portada": "videos/la-voz-robada-cap01-portada.jpg",
+      "descripcion_tiktok": "Le robaron su canción... y ahora la canta la estrella más famosa del país 😱🫐 Capítulo 1: La canción. ¿Quién canta de verdad? Comenta VOZ para el Capítulo 2 #frutinovela #frutinovelas #telenovela #drama #parati",
+      "youtube_url": "https://youtube.com/shorts/R87LszG_9is",
+      "tiktok": "pendiente",
+      "tiktok_url": null
     }
   ],
   "videos_largos": [
@@ -105,7 +118,7 @@
       "video": "videos/la-pera-traicionada-historia-completa.mp4",
       "portada": "videos/la-pera-traicionada-historia-completa-portada.jpg",
       "youtube_url": null,
-      "youtube": "pendiente (límite de Windsor: 1 subida a YouTube al día)"
+      "youtube": "pendiente (límite de Windsor: 1 subida a YouTube al día; el 2026-12-25 se usó para el Cap. 1 de La Voz Robada)"
     }
   ]
 }
