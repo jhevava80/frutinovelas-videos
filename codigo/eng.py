@@ -67,6 +67,11 @@ SP={
  'peral':dict(b=pear,g=('#E9E58A','#B9BE45','#7C8A28'),fy=-345,ex=50,iris='#3E8E5A',lash=0,lip='#8A3B2E',brow='#E8E4DA',es=.88,sh=(118,-245),limb='#A9B23C'),
  'coco':dict(b=ol(165,180,-300),g=('#9A6A45','#6B4326','#3F2413'),fy=-350,ex=54,iris='#222222',lash=0,lip='#5A1E16',brow='#22120A',es=.9,sh=(145,-250),limb='#6B4326'),
  'aguacate':dict(b=pear,g=('#7FA64A','#4C7A2C','#2C5218'),fy=-345,ex=48,iris='#4A3218',lash=0,lip='#6A2E22',brow='#1F300F',es=.85,sh=(118,-245),limb='#4C7A2C'),
+ # La Voz Robada (desde el 2026-12-25)
+ 'mora':dict(b=ol(150,178,-292),g=('#A266C8','#5E2C88','#2E0E4A'),fy=-352,ex=52,iris='#D08A2E',lash=1,lip='#FF5C9A',brow='#1A0A24',es=1.0,sh=(128,-245),limb='#6A3A92'),
+ 'tomate':dict(b=ol(172,158,-275),g=('#FF8A72','#E8261E','#A40E10'),fy=-330,ex=50,iris='#5A3A1E',lash=0,lip='#7A1A12',brow='#3A1A0A',es=.95,sh=(150,-232),limb='#E8261E'),
+ 'granada':dict(b=ol(180,182,-300),g=('#FF7A96','#D0103A','#7A0624'),fy=-356,ex=54,iris='#7A2A6A',lash=1,lip='#FF1A5A',brow='#3A0010',es=1.02,sh=(156,-250),limb='#D0103A'),
+ 'maracuya':dict(b=ol(158,172,-290),g=('#B884A8','#6E3A62','#3E1A3A'),fy=-345,ex=46,iris='#C9A400',lash=0,lip='#3A0A1A',brow='#120610',es=.88,sh=(136,-245),limb='#6E3A62'),
 }
 def eye(c,x,y,s,side,emo,blink,look,D):
     rx,ry=40*s,50*s
@@ -166,6 +171,10 @@ def char(c,k,x,y,s=1,emo='neutral',mouth=0,t=0,look=(0,0),hands=None,flip=1,walk
     elif k=='sandia': legs(c,D,walk,t,'#D3122E')
     elif k=='perla' and 'gala' in variant: legs(c,D,walk,t,'#FFD23C')
     elif k=='perla' and 'vestido' not in variant: legs(c,D,walk,t,'#E77FA0')
+    elif k=='mora': legs(c,D,walk,t,'#E8343A')
+    elif k=='tomate': legs(c,D,walk,t,'#F2F2F2','#3A3A4A')
+    elif k=='granada': legs(c,D,walk,t,'#FFD23C')
+    elif k=='maracuya': legs(c,D,walk,t,'#15100F','#2A1030')
     c.drawPath(body,P(None,sh=rad(-50,-420,330,D['g'],[0,.5,1])))
     c.save(); c.clipPath(body,True)
     if k in('perla','peral'):
@@ -183,6 +192,20 @@ def char(c,k,x,y,s=1,emo='neutral',mouth=0,t=0,look=(0,0),hands=None,flip=1,walk
         for i in range(90 if k=='kike' else 70):
             a,b=rnd.uniform(-160,160),rnd.uniform(-480,-110); c.drawLine(a,b,a+rnd.uniform(-5,5),b+13,P(C(D['g'][2],130),sw=3))
     if k=='aguacate': ell(c,0,-250,120,130,P('#E9EDA0'))
+    if k=='mora':
+        for j in range(9):
+            for i in range(-4,5):
+                x=i*40+(20 if j%2 else 0); y=-458+j*40
+                ell(c,x,y,19,19,P(C('#24083A',70),sw=4)); ell(c,x-6,y-7,6,5,P(C('#E6C8FF',90)))
+    if k=='granada':
+        rnd=random.Random(6)
+        for i in range(26): ell(c,rnd.uniform(-160,160),rnd.uniform(-470,-230),5,4,P(C('#FFD0DA',90)))
+    if k=='maracuya':
+        rnd=random.Random(12)
+        for i in range(45): ell(c,rnd.uniform(-150,150),rnd.uniform(-450,-230),4,4,P(C('#F2D8EA',110)))
+    if k=='tomate':
+        rnd=random.Random(2)
+        for i in range(12): ell(c,rnd.uniform(-140,140),rnd.uniform(-420,-260),5,3,P(C('#FFD0C0',70)))
     if k=='limon':
         rnd=random.Random(8)
         for i in range(40): ell(c,rnd.uniform(-160,160),rnd.uniform(-560,-200),4,3,P(C('#D59E08',110)))
@@ -204,6 +227,24 @@ def char(c,k,x,y,s=1,emo='neutral',mouth=0,t=0,look=(0,0),hands=None,flip=1,walk
         c.drawRect(R(-200,-240,400,200),P('#3A2B57')); c.drawPath(poly([(-40,-242),(40,-242),(0,-170)]),P('#FFFFFF')); c.drawLine(-200,-242,200,-242,P(OUT,sw=6))
     if k=='peral':
         c.drawRect(R(-200,-215,400,200),P('#8A5A32')); c.drawPath(poly([(-50,-217),(50,-217),(0,-130)]),P('#F2E3C0')); c.drawLine(-200,-217,200,-217,P(OUT,sw=6))
+    if k=='mora':
+        c.drawRect(R(-200,-212,400,200),P(None,sh=lin(0,-212,0,-20,['#FFD24A','#E8961A'])))
+        for i in range(6):
+            x=-150+i*60; y=-170+(i%2)*50; ell(c,x,y,9,7,P(C('#FFFFFF',200))); c.drawLine(x+8,y,x+8,y-28,P(C('#FFFFFF',200),sw=4))
+        c.drawLine(-200,-213,200,-213,P('#E8343A',sw=12))
+    if k=='tomate':
+        c.drawRect(R(-200,-215,400,200),P('#2F6E8F'))
+        c.drawPath(poly([(-60,-150),(-30,-185),(0,-130),(30,-185),(60,-150)],False),P('#FFD23C',sw=8)); c.drawLine(-200,-216,200,-216,P(OUT,sw=6))
+    if k=='granada':
+        c.drawRect(R(-200,-222,400,210),P(None,sh=lin(-160,-222,160,-20,['#FFF0A0','#F2BE3A','#C98A10'])))
+        rnd=random.Random(4)
+        for i in range(30): ell(c,rnd.uniform(-180,180),rnd.uniform(-210,-30),5,5,P(C('#FFFFFF',rnd.randint(120,230))))
+        c.drawLine(-200,-223,200,-223,P('#FFFFFF',sw=8))
+    if k=='maracuya':
+        c.drawRect(R(-200,-245,400,230),P(None,sh=lin(-160,0,160,0,['#3A1A44','#1A0820'])))
+        c.drawPath(poly([(-56,-250),(56,-250),(0,-120)]),P('#F7E9C0'))
+        c.drawPath(poly([(-56,-250),(-104,-250),(-14,-100),(0,-120)]),P('#5A2A66')); c.drawPath(poly([(56,-250),(104,-250),(14,-100),(0,-120)]),P('#5A2A66'))
+        c.drawLine(-200,-247,200,-247,P(OUT,sw=6))
     c.restore()
     c.drawPath(body,P(OUT,sw=8))
     if k=='perla' and 'vestido' in variant:
@@ -262,6 +303,24 @@ def char(c,k,x,y,s=1,emo='neutral',mouth=0,t=0,look=(0,0),hands=None,flip=1,walk
         q=oval(0,-500,170,30); fo(c,q,'#D8B46A',7); q=smooth([(-84,-506),(-72,-585),(0,-604),(72,-585),(84,-506),(0,-496)]); fo(c,q,'#E6C680',7); c.drawLine(-82,-520,82,-520,P('#7A3A1C',sw=16))
     if k=='coco':
         for a in(-30,-10,10,30): c.drawLine(a,-474,a*1.6,-520,P('#3F2413',sw=9))
+    if k=='mora':
+        c.drawLine(0,-466,4,-512,P(OUT,sw=16)); c.drawLine(0,-466,4,-512,P('#5A8A2A',sw=8))
+        for a in range(5):
+            an=-pi/2+(a-2)*.62; q=smooth([(0,-462),(70*cos(an-.25),-462+44*sin(an-.25)),(96*cos(an),-462+60*sin(an)),(70*cos(an+.25),-462+44*sin(an+.25))]); fo(c,q,'#6CB83A',5)
+        if 'pañuelo' not in variant:
+            for a in range(5): ell(c,-92+15*cos(a*1.257),-430+15*sin(a*1.257),12,12,P('#FF5C5C'))
+            ell(c,-92,-430,9,9,P('#FFE36B'))
+    if k=='tomate':
+        c.drawLine(0,-430,6,-478,P(OUT,sw=16)); c.drawLine(0,-430,6,-478,P('#3E8A28',sw=8))
+        for a in range(6):
+            an=a*pi/3+.3; fo(c,smooth([(0,-432),(60*cos(an-.3),-432+26*sin(an-.3)),(92*cos(an),-432+34*sin(an)),(60*cos(an+.3),-432+26*sin(an+.3))]),'#4FA83A',5)
+    if k=='granada':
+        q=poly([(-58,-470),(-62,-540),(-36,-512),(-18,-556),(0,-520),(18,-556),(36,-512),(62,-540),(58,-470)]); fo(c,q,P(None,sh=lin(0,-556,0,-470,['#FFE9A0','#E0A82A'])),6)
+        for a,b in((0,-500),(-36,-492),(36,-492)): ell(c,a,b,8,8,P('#FF3B8A'))
+        for sd in(-1,1): c.drawCircle(sd*178,-300,22,P('#FFD23C',sw=7))
+    if k=='maracuya':
+        c.save(); c.translate(-20,-450); c.rotate(-10)
+        fo(c,oval(0,0,120,22),'#15100F',6); fo(c,skia.Path().addRoundRect(R(-72,-96,144,100),26,26),'#15100F',6); c.drawRect(R(-72,-30,144,20),P('#FFD23C')); c.restore()
     face(c,D,emo,mouth,bl,look,t)
     if k in('limon','peral'):
         yy=D['fy']+72*D['es']; col='#15100F' if k=='limon' else '#F3EFE4'
@@ -274,6 +333,14 @@ def char(c,k,x,y,s=1,emo='neutral',mouth=0,t=0,look=(0,0),hands=None,flip=1,walk
         yy=D['fy']
         for sd in(-1,1): fo(c,skia.Path().addRoundRect(R(sd*58-46,yy-32,92,62),18,18),'#0A0A0A',5); c.drawLine(sd*58-24,yy-14,sd*58-4,yy-20,P(C('#FFFFFF',160),sw=6))
         c.drawLine(-14,yy-10,14,yy-10,P('#0A0A0A',sw=12))
+    if k=='maracuya':
+        yy=D['fy']+76*D['es']
+        for sd in(-1,1):
+            q=skia.Path(); q.moveTo(0,yy-4); q.cubicTo(sd*30,yy-18,sd*60,yy-4,sd*70,yy-26); q.cubicTo(sd*60,yy+8,sd*26,yy+6,0,yy+4); q.close(); c.drawPath(q,P('#120610'))
+        c.drawPath(poly([(-8,-246),(8,-246),(14,-150),(0,-128),(-14,-150)]),P('#FFD23C')); c.drawLine(-8,-246,8,-246,P(OUT,sw=4))
+    if k=='tomate' and 'audif' in variant:
+        c.drawPath(path2([(-176,-330),(0,-560),(176,-330)]),P(OUT,sw=26)); c.drawPath(path2([(-176,-330),(0,-560),(176,-330)]),P('#3A3A4A',sw=16))
+        for sd in(-1,1): fo(c,skia.Path().addRoundRect(R(sd*176-30,-380,60,100),24,24),'#2A2A34',6); ell(c,sd*176,-330,14,30,P('#2FC0C0'))
     if k=='aguacate':
         yy=D['fy']
         for sd in(-1,1): c.drawCircle(sd*48,yy,46,P('#E5B84A',sw=7))
@@ -282,8 +349,8 @@ def char(c,k,x,y,s=1,emo='neutral',mouth=0,t=0,look=(0,0),hands=None,flip=1,walk
         for i in range(11):
             a=-70+i*14; yy=D['fy']+128+22*(1-(a/75)**2)
             ell(c,a,yy,10,10,P('#FFFFFF')); c.drawCircle(a,yy,10,P('#B9A9CF',sw=2.5))
-    hc={'limon':'#FFFFFF','coco':None}.get(k)
-    sl={'limon':'#2A2A3C','coco':'#1A1A1A','kike':'#3C78B8','aguacate':'#3A2B57','peral':'#8A5A32'}.get(k,D['limb'])
+    hc={'limon':'#FFFFFF','coco':None,'maracuya':'#FFFFFF'}.get(k)
+    sl={'limon':'#2A2A3C','coco':'#1A1A1A','kike':'#3C78B8','aguacate':'#3A2B57','peral':'#8A5A32','tomate':'#2F6E8F','maracuya':'#2A1030'}.get(k,D['limb'])
     limb(c,-sx,sy,hl[0],hl[1],sl,bend=24,handcol=hc or D['limb']); limb(c,sx,sy,hr[0],hr[1],sl,bend=-24,handcol=hc or D['limb'])
     if k=='sandia':
         for h in(hl,hr): ell(c,h[0],h[1],22,22,P('#D3122E'))
