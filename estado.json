@@ -2,8 +2,8 @@
   "serie_actual": "La Voz Robada",
   "total_capitulos": 7,
   "siguiente": {
-    "numero": 2,
-    "nombre": "El cuaderno"
+    "numero": 3,
+    "nombre": "La audición"
   },
   "capitulos": [
     {
@@ -109,6 +109,19 @@
       "youtube_url": "https://youtube.com/shorts/R87LszG_9is",
       "tiktok": "pendiente",
       "tiktok_url": null
+    },
+    {
+      "serie": "La Voz Robada",
+      "numero": 2,
+      "nombre": "El cuaderno",
+      "fecha": "2026-12-26",
+      "resumen": "Tomás mete a Mora de noche en Estudios Granada; se esconden de un guardia coco tras una maceta. En la oficina de Maracuyá recuperan el cuaderno y, tras una cortina, hallan la máquina de voces con cintas de cantantes de la calle (y una de Mora en el mercado). Maracuyá los atrapa, despide a Tomás y amenaza con denunciar a Mora si canta su canción. Gianna lo vio todo y desde la ventana deja caer una nota: 'Ayúdame'.",
+      "video": "videos/la-voz-robada-cap02.mp4",
+      "portada": "videos/la-voz-robada-cap02-portada.jpg",
+      "descripcion_tiktok": "Entraron de noche por su cuaderno... y descubrieron la máquina que roba voces 😱🫐 Capítulo 2: El cuaderno. ¿Por qué la estrella le pide ayuda? Comenta NOTA para el Capítulo 3 #frutinovela #frutinovelas #telenovela #drama #parati",
+      "youtube_url": "https://youtube.com/shorts/emGUmK0Fbcw",
+      "tiktok": "pendiente",
+      "tiktok_url": null
     }
   ],
   "videos_largos": [
@@ -118,7 +131,7 @@
       "video": "videos/la-pera-traicionada-historia-completa.mp4",
       "portada": "videos/la-pera-traicionada-historia-completa-portada.jpg",
       "youtube_url": null,
-      "youtube": "pendiente (límite de Windsor: 1 subida a YouTube al día; el 2026-12-25 se usó para el Cap. 1 de La Voz Robada)"
+      "youtube": "pendiente (límite de Windsor: 1 subida a YouTube al día; el 2026-12-25 y el 2026-12-26 se usó para los capítulos de La Voz Robada)"
     }
   ]
 }
