@@ -2,8 +2,8 @@
   "serie_actual": "La Voz Robada",
   "total_capitulos": 7,
   "siguiente": {
-    "numero": 3,
-    "nombre": "La audición"
+    "numero": 4,
+    "nombre": "La trampa"
   },
   "capitulos": [
     {
@@ -120,6 +120,19 @@
       "portada": "videos/la-voz-robada-cap02-portada.jpg",
       "descripcion_tiktok": "Entraron de noche por su cuaderno... y descubrieron la máquina que roba voces 😱🫐 Capítulo 2: El cuaderno. ¿Por qué la estrella le pide ayuda? Comenta NOTA para el Capítulo 3 #frutinovela #frutinovelas #telenovela #drama #parati",
       "youtube_url": "https://youtube.com/shorts/emGUmK0Fbcw",
+      "tiktok": "pendiente",
+      "tiktok_url": null
+    },
+    {
+      "serie": "La Voz Robada",
+      "numero": 3,
+      "nombre": "La audición",
+      "fecha": "2026-12-27",
+      "resumen": "Con la nota de Gianna ('Ayúdame'), Tomás le muestra a Mora el cartel del concurso La Gran Voz Frutal (jurado: Gianna) y le da un antifaz morado con estrellas. Como 'La Mora Enmascarada' canta 'Luna de mercado'; Gianna dice que esa voz es real, 'sin trucos y sin máquinas', y le da el pase dorado a la semifinal. Tras bambalinas Gianna le dice que sabe quién es y que mañana le contará todo. Maracuyá compara en su máquina la cinta del mercado con la de la Enmascarada: son idénticas. 'Esta vez no te vas a escapar'.",
+      "video": "videos/la-voz-robada-cap03.mp4",
+      "portada": "videos/la-voz-robada-cap03-portada.jpg",
+      "descripcion_tiktok": "Se puso un antifaz para cantar otra vez... pero una voz no se puede esconder 😱🫐 Capítulo 3: La audición. ¿Qué hará Maracuyá? Comenta ANTIFAZ para el Capítulo 4 #frutinovela #frutinovelas #telenovela #drama #parati",
+      "youtube_url": "https://youtube.com/shorts/VJOo80ExVb8",
       "tiktok": "pendiente",
       "tiktok_url": null
     }
