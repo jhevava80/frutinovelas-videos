@@ -2,8 +2,8 @@
   "serie_actual": "La Voz Robada",
   "total_capitulos": 7,
   "siguiente": {
-    "numero": 4,
-    "nombre": "La trampa"
+    "numero": 5,
+    "nombre": "El secreto de Gianna"
   },
   "capitulos": [
     {
@@ -133,6 +133,19 @@
       "portada": "videos/la-voz-robada-cap03-portada.jpg",
       "descripcion_tiktok": "Se puso un antifaz para cantar otra vez... pero una voz no se puede esconder 😱🫐 Capítulo 3: La audición. ¿Qué hará Maracuyá? Comenta ANTIFAZ para el Capítulo 4 #frutinovela #frutinovelas #telenovela #drama #parati",
       "youtube_url": "https://youtube.com/shorts/VJOo80ExVb8",
+      "tiktok": "pendiente",
+      "tiktok_url": null
+    },
+    {
+      "serie": "La Voz Robada",
+      "numero": 4,
+      "nombre": "La trampa",
+      "fecha": "2026-12-28",
+      "resumen": "Maracuyá descubre que Mora es La Mora Enmascarada y le ofrece mil monedas al mes por ser la voz secreta de Gianna; ella se niega. En la semifinal, mientras Tomás revisa los micrófonos, una mano con guante blanco echa ají del diablo en su té de miel. Mora pierde la voz en el escenario, la abuchean y huye. Tomás encuentra el frasco de ají bajo el tocador. Alguien toca la puerta del camerino.",
+      "video": "videos/la-voz-robada-cap04.mp4",
+      "portada": "videos/la-voz-robada-cap04-portada.jpg",
+      "descripcion_tiktok": "No pudo comprar su voz... así que decidió quitársela 😱🫐 Capítulo 4: La trampa. ¿Recuperará Mora su voz a tiempo? Comenta AJÍ para el Capítulo 5 #frutinovela #frutinovelas #telenovela #drama #parati",
+      "youtube_url": "https://youtube.com/shorts/ZhLFkMrizr4",
       "tiktok": "pendiente",
       "tiktok_url": null
     }
