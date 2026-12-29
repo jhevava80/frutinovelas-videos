@@ -2,8 +2,8 @@
   "serie_actual": "La Voz Robada",
   "total_capitulos": 7,
   "siguiente": {
-    "numero": 5,
-    "nombre": "El secreto de Gianna"
+    "numero": 6,
+    "nombre": "La final"
   },
   "capitulos": [
     {
@@ -146,6 +146,19 @@
       "portada": "videos/la-voz-robada-cap04-portada.jpg",
       "descripcion_tiktok": "No pudo comprar su voz... así que decidió quitársela 😱🫐 Capítulo 4: La trampa. ¿Recuperará Mora su voz a tiempo? Comenta AJÍ para el Capítulo 5 #frutinovela #frutinovelas #telenovela #drama #parati",
       "youtube_url": "https://youtube.com/shorts/ZhLFkMrizr4",
+      "tiktok": "pendiente",
+      "tiktok_url": null
+    },
+    {
+      "serie": "La Voz Robada",
+      "numero": 5,
+      "nombre": "El secreto de Gianna",
+      "fecha": "2026-12-29",
+      "resumen": "Gianna llega al camerino con un remedio de miel, limón y jengibre y la voz de Mora vuelve. Confiesa que hace diez años cantaba en la plaza, firmó con Maracuyá sin leer la letra pequeña, desafinó en su primer concierto y desde entonces la máquina canta por ella con voces de cantantes pobres. El contrato la culpa a ella si descubren la máquina. Mora, Tomás y Gianna hacen un pacto (¡Aliadas!). Maracuyá sella un registro de \"Corazón de mora\" a su nombre.",
+      "video": "videos/la-voz-robada-cap05.mp4",
+      "portada": "videos/la-voz-robada-cap05-portada.jpg",
+      "descripcion_tiktok": "La estrella más famosa del país tenía un secreto... ¡no sabe cantar! 😱🫐 Capítulo 5: El secreto de Gianna. ¿Podrán ganarle juntas? Comenta ALIADAS para el Capítulo 6 #frutinovela #frutinovelas #telenovela #drama #parati",
+      "youtube_url": "https://youtube.com/shorts/h-ereCAdhhc",
       "tiktok": "pendiente",
       "tiktok_url": null
     }
