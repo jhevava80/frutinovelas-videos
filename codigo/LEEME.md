@@ -5,6 +5,7 @@
 - `capNN/`: guion (`story.py`), escenas (`scenes.py`; desde el Cap. 3 reutiliza fondos del Cap. 2), `mix.py` y `cover.py` de cada capítulo publicado.
 - `cap01/`: Cap. 1 de La Pera Traicionada adaptado al motor común (regenerado el 2026-12-24 para el video largo).
 - `vr01/` ... (vr04 añade el camerino, la taza de té, el maletín y el frasco de ají; `vr04/rasp.py` pone la voz ronca: correrlo después de tts.py): capítulos de **La Voz Robada** (serie desde el 2026-12-25; `vrNN` = capítulo NN). Personajes nuevos en `eng.py` (`mora`, `tomate`, `granada`, `maracuya`) y voces en `voces.py` (MORA, TOMÁS, GIANNA, MARACUYÁ). Usar `PYTHONPATH=codigo:codigo/vrNN`.
+- `vr05/`: Cap. 5 (canasta, guitarrita, contrato, registro con sello, jaula dorada, manos del pacto, recuerdo en sepia). Gianna joven: `char('granada',...,variant='calle')` (pañoleta roja y vestido azul, en `eng.py`). Voz ronca: `vr05/rasp.py` (cada capítulo usa su propia copia para leer su `story.py`).
 - `largo/`: video largo horizontal con la historia completa (`titulos.py` para títulos y portada, `armar.sh` para unir los capítulos).
 
 Requisitos: `pip install skia-python kokoro-onnx soundfile scipy`, ffmpeg, modelos `kokoro-v1.0.onnx` y `voices-v1.0.bin`

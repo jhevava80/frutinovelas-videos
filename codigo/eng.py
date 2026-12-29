@@ -235,7 +235,12 @@ def char(c,k,x,y,s=1,emo='neutral',mouth=0,t=0,look=(0,0),hands=None,flip=1,walk
     if k=='tomate':
         c.drawRect(R(-200,-215,400,200),P('#2F6E8F'))
         c.drawPath(poly([(-60,-150),(-30,-185),(0,-130),(30,-185),(60,-150)],False),P('#FFD23C',sw=8)); c.drawLine(-200,-216,200,-216,P(OUT,sw=6))
-    if k=='granada':
+    if k=='granada' and 'calle' in variant:   # Gianna joven, cuando cantaba en la calle (Cap. 5)
+        c.drawRect(R(-200,-222,400,210),P(None,sh=lin(0,-222,0,-20,['#7FB8D8','#3F7EA6'])))
+        for i in range(5): c.drawLine(-200,-200+i*40,200,-200+i*40,P(C('#FFFFFF',60),sw=6))
+        fo(c,skia.Path().addRect(R(60,-150,60,50)),'#E8B04A',4)
+        c.drawLine(-200,-223,200,-223,P(OUT,sw=6))
+    elif k=='granada':
         c.drawRect(R(-200,-222,400,210),P(None,sh=lin(-160,-222,160,-20,['#FFF0A0','#F2BE3A','#C98A10'])))
         rnd=random.Random(4)
         for i in range(30): ell(c,rnd.uniform(-180,180),rnd.uniform(-210,-30),5,5,P(C('#FFFFFF',rnd.randint(120,230))))
@@ -314,7 +319,9 @@ def char(c,k,x,y,s=1,emo='neutral',mouth=0,t=0,look=(0,0),hands=None,flip=1,walk
         c.drawLine(0,-430,6,-478,P(OUT,sw=16)); c.drawLine(0,-430,6,-478,P('#3E8A28',sw=8))
         for a in range(6):
             an=a*pi/3+.3; fo(c,smooth([(0,-432),(60*cos(an-.3),-432+26*sin(an-.3)),(92*cos(an),-432+34*sin(an)),(60*cos(an+.3),-432+26*sin(an+.3))]),'#4FA83A',5)
-    if k=='granada':
+    if k=='granada' and 'calle' in variant:
+        c.save(); c.translate(0,-468); fo(c,oval(0,0,150,30),'#E8343A',5); c.restore()   # pañoleta roja en vez de corona
+    elif k=='granada':
         q=poly([(-58,-470),(-62,-540),(-36,-512),(-18,-556),(0,-520),(18,-556),(36,-512),(62,-540),(58,-470)]); fo(c,q,P(None,sh=lin(0,-556,0,-470,['#FFE9A0','#E0A82A'])),6)
         for a,b in((0,-500),(-36,-492),(36,-492)): ell(c,a,b,8,8,P('#FF3B8A'))
         for sd in(-1,1): c.drawCircle(sd*178,-300,22,P('#FFD23C',sw=7))

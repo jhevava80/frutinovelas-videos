@@ -1,0 +1,48 @@
+# Música y efectos de La Voz Robada Cap. 5 (correr en la carpeta de trabajo con T.json y v/; antes correr vr04/rasp.py)
+from mixlib import *
+from story import SING
+def melody(a,b,g=.13):
+    # melodía de "Corazón de mora" en piano (sintetizada, original; la misma del Cap. 1)
+    ns=[64,67,69,67,64,62,60,62,64,67,72,71,69,67]; t=a;i=0
+    while t<b-.2: add(mus,piano(ns[i%len(ns)]+12,1.2),t,g); t+=.42;i+=1
+sec(0,s('h2'),[Dm,E],.42,0,1.1,1,1)
+sec(s('h2'),s('t1'),[Am,F,Dm,E],.5,1,.85)
+sec(s('t1'),s('r1'),[Dm,Bb,E],.36,1,1.3)
+sec(s('r1'),s('r3'),[Am,F,Dm,E],.5,1,.8)
+sec(s('r3'),s('s1'),[C_,G,Am,F],.45,1,.7)
+sec(s('s1'),s('s5'),[Am,F,C_,G],.55,1,.6)                 # recuerdo
+sec(s('s5'),s('s7'),[Am,F,G,E],.55,1,.75)
+sec(s('s7'),s('w1'),[Dm,E],.42,0,.9,1,1)
+sec(s('w1'),s('w4'),[Dm,Bb,E],.4,1,1.0,1,1)
+sec(s('w4'),s('a1'),[Am,F,G,E],.55,1,.7)
+sec(s('a1'),s('a5'),[C_,G,Am,F],.45,1,.8)
+sec(s('a5'),s('v3'),[F,G,C_,Am],.42,1,.95)
+sec(s('v3'),s('x1'),[C_,Am,F,G],.42,0,.7); melody(s('v3'),s('x1'))
+sec(s('x1'),s('e1'),[Dm,Bb,E],.4,1,1.1,1,1)
+sec(s('e1'),TOT,[Dm,Bb,E,E],.42,1,1.0,1,1)
+sting(.15,(45,57,60,64,68),1.2,.45)
+whoosh(s('h2')); sting(s('h2')+2.6,(44,51,56,59),1.0,.35)
+whoosh(s('t1')); sting(s('t1'),(45,57,60,64,69),1.6,.5)
+creak(s('r1')+.3,1.3,.2); steps(s('r1')+1.5,6,.32,.25)
+dun(s('r2')+.2)
+for i in range(3): bell(s('r3')+2.4+i*.35,79+i*4,.08)
+amb(s('s2'),s('s5'),.04,500,5000)
+sting(s('s3')+3.2,(44,50,56,59,62),1.2,.4)
+add(fx,filt(noise(1.3),[2500,7000],'band')*.4*(1+np.sin(2*np.pi*9*tt(1.3))),s('s4')-.2,.12)   # pluma
+sting(s('s4')+1.8,(45,57,60,64,68),1.0,.35)
+for i in range(18): add(fx,filt(noise(.3),[300,1800],'band')*np.exp(-tt(.3)*6),s('s5')+2.2+rng.random()*3,.1)   # risas
+gasp(s('s5')+1.4,.18)
+dun(s('s6')+1.4)
+for i in range(10): add(fx,filt(noise(.04),[2000,7000],'band')*np.exp(-tt(.04)*70),s('s7')+2.4+rng.random()*2,.13)
+sting(s('s8')+.1,(45,57,60,64,68),1.1,.4)
+dun(s('w2')+.4)
+sting(s('w3')+.4,(44,50,56,59,62),1.6,.5)
+slam(s('w4')+.6,.45)
+sting(s('a1')+.2,(48,55,60,64,67),1.2,.4)
+sting(s('a5')+.3,(48,55,60,64,67,72),1.6,.45)
+for i in range(3): slam(s('a5')+.4+i*.35,.2)
+whoosh(s('x1'))
+creak(s('x1')+.4,1.0,.15)
+slam(s('x2')-.6+1.6,.9); sting(s('x2')+1.2,(44,50,56,59,62),1.6,.5)
+sting(s('e1')+1.0,(45,57,60,64,69),1.6,.45)
+finish(SING)
