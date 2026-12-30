@@ -2,8 +2,8 @@
   "serie_actual": "La Voz Robada",
   "total_capitulos": 7,
   "siguiente": {
-    "numero": 6,
-    "nombre": "La final"
+    "numero": 7,
+    "nombre": "El gran final"
   },
   "capitulos": [
     {
@@ -159,6 +159,19 @@
       "portada": "videos/la-voz-robada-cap05-portada.jpg",
       "descripcion_tiktok": "La estrella más famosa del país tenía un secreto... ¡no sabe cantar! 😱🫐 Capítulo 5: El secreto de Gianna. ¿Podrán ganarle juntas? Comenta ALIADAS para el Capítulo 6 #frutinovela #frutinovelas #telenovela #drama #parati",
       "youtube_url": "https://youtube.com/shorts/h-ereCAdhhc",
+      "tiktok": "pendiente",
+      "tiktok_url": null
+    },
+    {
+      "serie": "La Voz Robada",
+      "numero": 6,
+      "nombre": "La final",
+      "fecha": "2026-12-30",
+      "resumen": "En la gran final en vivo, dos guardias coco le cierran el paso a Tomás y Maracuyá se adueña de la consola. Mora canta sin antifaz, pero un guante blanco apaga su micrófono y suena una pista falsa para que parezca playback; el público abuchea. Tomás llega a la consola: el cable del micrófono está cortado. Mora canta sin micrófono y todo el teatro canta con ella; Gianna: 'Eso sí es una voz de verdad'. Maracuyá muestra el registro de 'Corazón de mora' a su nombre y exige descalificarla. Tomás tiene algo que él no sabe, y Gianna toma el micrófono: 'Yo tengo algo que confesar'.",
+      "video": "videos/la-voz-robada-cap06.mp4",
+      "portada": "videos/la-voz-robada-cap06-portada.jpg",
+      "descripcion_tiktok": "Le apagaron el micrófono en plena final... pero nadie puede apagar una voz de verdad 😱🫐 Capítulo 6: La final. ¿Qué confesará Gianna? Comenta FINAL para el Capítulo 7 #frutinovela #frutinovelas #telenovela #drama #parati",
+      "youtube_url": "https://youtube.com/shorts/aZjP94xSeng",
       "tiktok": "pendiente",
       "tiktok_url": null
     }
