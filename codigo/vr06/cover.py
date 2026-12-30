@@ -1,0 +1,15 @@
+# Portada La Voz Robada Cap. 6 (1080x1920, todo el texto entre y=260 y y=1660)
+from scenes import *
+sf_=skia.Surface(W,H);c=sf_.getCanvas();t=2.0
+c.save();cam(c,540,1560,1.0);contest_bg(c,0);c.restore()
+c.drawRect(R(0,0,W,H),P(C('#140818',110)))
+spot(c,540,70)
+micoff(c,880,860,.8)
+char(c,'maracuya',860,1420,.8,'angry',0,t,(-.8,0),hands=((-230,-150),(240,-480)),front=lambda c,hl,hr:regdoc(c,hr[0]-70,hr[1]-150,.28,8))
+char(c,'tomate',200,1420,.78,'angry',0,t,(.8,0),variant='audif')
+char(c,'mora',540,1460,1.12,'love',0,t,(0,-.3),hands=((-260,-420),(260,-420)))
+musicnotes(c,t,540,980,6,'#FFFFFF')
+vig(c,160,'#05020A')
+bigt(c,425,.86);fo(c,skia.Path().addRoundRect(R(140,608,800,90),45,45),'#6A2C9A',8,C('#FFE9A8'));text(c,'CAPÍTULO 6: LA FINAL',540,674,'title',60,maxw=740)
+text(c,'¡LE APAGARON',540,1518,'title',100,'#FFFFFF','#1A0614',30,maxw=980);text(c,'EL MICRÓFONO!',540,1630,'title',108,'#FFD23C','#1A0614',34,maxw=980)
+sf_.makeImageSnapshot().save('portada.png',skia.kPNG)
