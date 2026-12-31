@@ -1,0 +1,15 @@
+# Portada La Voz Robada Cap. 7 (1080x1920, todo el texto entre y=260 y y=1660)
+from scenes import *
+sf_=skia.Surface(W,H);c=sf_.getCanvas();t=2.0
+c.save();cam(c,540,1560,1.0);contest_bg(c,0);c.restore()
+c.drawRect(R(0,0,W,H),P(C('#140818',110)))
+spot(c,540,80,'#FFE9A0')
+confetti(c,3.0,0,70,1)
+char(c,'maracuya',880,1440,.72,'cry',0,t,(-.8,0),hands=((-150,-350),(150,-300)),front=lambda c,hl,hr:broom(c,hl[0]+40,hl[1]+120,.8,-12))
+char(c,'tomate',190,1420,.78,'love',0,t,(.8,0),variant='audif')
+char(c,'granada',740,1380,.8,'happy',0,t,(-.5,0))
+char(c,'mora',470,1460,1.1,'love',0,t,(0,-.3),hands=((-200,-150),(240,-480)),front=lambda c,hl,hr:trophy(c,hr[0],hr[1]-60,.8,t))
+vig(c,160,'#05020A')
+bigt(c,425,.86);fo(c,skia.Path().addRoundRect(R(120,608,840,90),45,45),'#6A2C9A',8,C('#FFE9A8'));text(c,'CAPÍTULO 7: EL GRAN FINAL',540,674,'title',60,maxw=780)
+text(c,'¡LA VERDAD',540,1518,'title',100,'#FFFFFF','#1A0614',30,maxw=980);text(c,'SALIÓ EN VIVO!',540,1630,'title',108,'#FFD23C','#1A0614',34,maxw=980)
+sf_.makeImageSnapshot().save('portada.png',skia.kPNG)
