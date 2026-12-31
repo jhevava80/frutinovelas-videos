@@ -2,8 +2,8 @@
   "serie_actual": "La Voz Robada",
   "total_capitulos": 7,
   "siguiente": {
-    "numero": 7,
-    "nombre": "El gran final"
+    "numero": 1,
+    "nombre": "Serie nueva (por planear)"
   },
   "capitulos": [
     {
@@ -172,6 +172,19 @@
       "portada": "videos/la-voz-robada-cap06-portada.jpg",
       "descripcion_tiktok": "Le apagaron el micrófono en plena final... pero nadie puede apagar una voz de verdad 😱🫐 Capítulo 6: La final. ¿Qué confesará Gianna? Comenta FINAL para el Capítulo 7 #frutinovela #frutinovelas #telenovela #drama #parati",
       "youtube_url": "https://youtube.com/shorts/aZjP94xSeng",
+      "tiktok": "pendiente",
+      "tiktok_url": null
+    },
+    {
+      "serie": "La Voz Robada",
+      "numero": 7,
+      "nombre": "El gran final",
+      "fecha": "2026-12-31",
+      "resumen": "Gianna confiesa en vivo que una máquina cantaba por ella. Tomás pone por los parlantes la grabación de Mora cantando en el mercado y otra de Maracuyá en la cabina: 'Yo corté el cable'. Maracuyá huye con el registro y se enreda en el cable que él mismo cortó; el registro es anulado, la máquina de voces se apaga y lo castigan a barrer el escenario y vender boletos. Mora gana La Gran Voz Frutal, canta a dúo con Gianna (con su voz de verdad) y Tomás y Mora se declaran. FIN.",
+      "video": "videos/la-voz-robada-cap07.mp4",
+      "portada": "videos/la-voz-robada-cap07-portada.jpg",
+      "descripcion_tiktok": "La estrella más famosa del país confesó la verdad... en vivo 😱🫐 Capítulo 7: El gran final. ¿Qué fruta quieres de protagonista en la próxima historia? Comenta tu fruta #frutinovela #frutinovelas #telenovela #drama #parati",
+      "youtube_url": "https://youtube.com/shorts/ldgMaMgGHFY",
       "tiktok": "pendiente",
       "tiktok_url": null
     }
