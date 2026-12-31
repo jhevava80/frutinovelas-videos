@@ -7,6 +7,8 @@
 - `vr01/` ... (vr04 añade el camerino, la taza de té, el maletín y el frasco de ají; `vr04/rasp.py` pone la voz ronca: correrlo después de tts.py): capítulos de **La Voz Robada** (serie desde el 2026-12-25; `vrNN` = capítulo NN). Personajes nuevos en `eng.py` (`mora`, `tomate`, `granada`, `maracuya`) y voces en `voces.py` (MORA, TOMÁS, GIANNA, MARACUYÁ). Usar `PYTHONPATH=codigo:codigo/vrNN`.
 - `vr05/`: Cap. 5 (canasta, guitarrita, contrato, registro con sello, jaula dorada, manos del pacto, recuerdo en sepia). Gianna joven: `char('granada',...,variant='calle')` (pañoleta roja y vestido azul, en `eng.py`). Voz ronca: `vr05/rasp.py` (cada capítulo usa su propia copia para leer su `story.py`).
 - `vr06/`: Cap. 6 (letrero GRAN FINAL, luz EN VIVO, cámaras de TV, cabina de sonido `booth_bg`, consola con palanca MIC `console`, cable cortado, parlantes, micrófono apagado `micoff`). En la cabina usar cam con fy≈1450 para que el letrero GIANNA de la ventana no choque con el rótulo superior.
+- `vr07/`: Cap. 7 (final): trofeo, escoba, taquilla de boletos, sello ANULADO, cable enredado, corazones y frutas del FIN. Voz grabada por parlantes: lista RADIO en `story.py` y correr `vr07/radio.py` después de tts.py.
+- `largo/titulos_vr.py` y `largo/armar_vr.sh`: video largo de La Voz Robada (`PYTHONPATH=codigo:codigo/vr07`).
 - `largo/`: video largo horizontal con la historia completa (`titulos.py` para títulos y portada, `armar.sh` para unir los capítulos).
 
 Requisitos: `pip install skia-python kokoro-onnx soundfile scipy`, ffmpeg, modelos `kokoro-v1.0.onnx` y `voices-v1.0.bin`
