@@ -9,6 +9,7 @@
 - `vr06/`: Cap. 6 (letrero GRAN FINAL, luz EN VIVO, cámaras de TV, cabina de sonido `booth_bg`, consola con palanca MIC `console`, cable cortado, parlantes, micrófono apagado `micoff`). En la cabina usar cam con fy≈1450 para que el letrero GIANNA de la ventana no choque con el rótulo superior.
 - `vr07/`: Cap. 7 (final): trofeo, escoba, taquilla de boletos, sello ANULADO, cable enredado, corazones y frutas del FIN. Voz grabada por parlantes: lista RADIO en `story.py` y correr `vr07/radio.py` después de tts.py.
 - `largo/titulos_vr.py` y `largo/armar_vr.sh`: video largo de La Voz Robada (`PYTHONPATH=codigo:codigo/vr07`).
+- `np01/` ...: capítulos de **La Naranja Prohibida** (serie desde el 2027-01-01; `npNN` = capítulo NN). Personajes nuevos en `eng.py` (`naranja` = Clara, `banano` = Bruno, `toronja` = Tía Toronja con variant `lentes`, `naranjo` = Don Naranjo) y voces en `voces.py` (CLARA, BRUNO, TORONJA, DON NARANJO). Fondos en `np01/scenes.py` (valle, orilla con el puente viejo, juguera y sus ruinas, casa de los Naranja). Usar `PYTHONPATH=codigo:codigo/npNN`.
 - `largo/`: video largo horizontal con la historia completa (`titulos.py` para títulos y portada, `armar.sh` para unir los capítulos).
 
 Requisitos: `pip install skia-python kokoro-onnx soundfile scipy`, ffmpeg, modelos `kokoro-v1.0.onnx` y `voices-v1.0.bin`

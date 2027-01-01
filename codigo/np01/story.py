@@ -1,0 +1,37 @@
+# La Naranja Prohibida - Capítulo 1: El puente
+SERIE='LA NARANJA PROHIBIDA'; CAP=1
+NOLABEL=('title','end')
+# (id, escena, quien, texto, pausa_despues)
+L=[
+("h1","hook","DON NARANJO","¡Si cruzas ese puente, dejas de ser mi hija!",.3),
+("h2","tease","NARRADOR","Se enamoró del único fruto que tenía prohibido... el hijo de la familia enemiga.",.5),
+("t1","title","NARRADOR","La Naranja Prohibida. Capítulo uno: El puente.",.5),
+("r1","valley","NARRADOR","En el valle de Río Dulce, un río separa a dos familias: los Naranja y los Banano.",.3),
+("r2","fire","NARRADOR","Hace veinte años, la juguera que compartían ardió en una sola noche. Desde entonces, nadie cruza el puente viejo.",.5),
+("f1","fiesta","NARRADOR","En la fiesta de la cosecha, Clara Naranja repartía jugo junto al río.",.2),
+("f2","clara","CLARA","¡Jugo de naranja recién exprimido! ¡El más dulce de todo el valle!",.3),
+("f3","toronja","TORONJA","Clara, sobrina, no te acerques al río. Del otro lado solo hay bananos traicioneros.",.3),
+("f4","toronja","CLARA","Ay, tía Toronja, esa pelea es de hace veinte años. ¡Yo ni había nacido!",.4),
+("p1","fall","NARRADOR","Pero al asomarse a la orilla, la tierra cedió...",.1),
+("p2","water","CLARA","¡Auxilio! ¡No sé nadar!",.3),
+("p3","dive","NARRADOR","Un joven se lanzó al agua sin pensarlo.",.2),
+("p4","rescue","BRUNO","¡Te tengo! ¡Agárrate fuerte de mí!",.5),
+("b1","shore","CLARA","Me salvaste la vida... ¿Cómo te llamas?",.3),
+("b2","shore","BRUNO","Bruno. ¿Y tú eres la del jugo más dulce del valle?",.3),
+("b3","shore","CLARA","Clara. Gracias, Bruno. Nunca te había visto por aquí.",.4),
+("b4","love","NARRADOR","Y en ese instante, los dos sintieron algo que ninguno esperaba.",.4),
+("b5","shore2","BRUNO","¿Te veo mañana, aquí mismo, al atardecer?",.3),
+("b6","shore2","CLARA","Aquí mismo. Al atardecer.",.5),
+("g1","twist","DON NARANJO","¡Clara! ¿Qué haces con ese banano? ¡Es el hijo de Don Plátano Banano!",.3),
+("g2","twist2","CLARA","¿Banano? ¿Tú eres... de la familia enemiga?",.3),
+("g3","twist2","BRUNO","Y tú eres una Naranja... Yo no sabía, Clara. Te lo juro.",.3),
+("g4","angry","DON NARANJO","¡Vete a tu platanal! ¡Y que no te vuelva a ver de este lado del río!",.4),
+("g5","bridge","NARRADOR","Bruno cruzó el puente viejo, pero antes de irse, miró hacia atrás.",.2),
+("g6","bridge2","BRUNO","Mañana, al atardecer. Aquí estaré.",.5),
+("g7","home","DON NARANJO","Su familia quemó nuestra juguera, hija. Si cruzas ese puente, dejas de ser mi hija.",.3),
+("g8","home2","CLARA","Papá... él me salvó la vida.",.5),
+("x1","ruins","NARRADOR","Esa noche, alguien caminó sola hasta las ruinas de la juguera.",.2),
+("x2","ruins2","TORONJA","Veinte años guardando este secreto... y ahora esa niña se enamora de un Banano.",.3),
+("x3","ruins3","TORONJA","Nadie puede saber quién prendió el fuego aquella noche.",.6),
+("e1","end","NARRADOR","¿Irá Clara al puente? ¿Y qué esconde la tía Toronja? Comenta PUENTE para el capítulo dos.",2.6),
+]
